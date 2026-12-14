@@ -4,6 +4,10 @@
     <loc>https://seosan-info.github.io/daegu-donggu/</loc>
   </url>
   <url>
+    <loc>https://seosan-info.github.io/daegu-donggu/special.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://seosan-info.github.io/daegu-donggu/guide/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -150,11 +154,5 @@
   <url>
     <loc>https://seosan-info.github.io/daegu-donggu/guide/dong/jungdae-dong/</loc>
     <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://seosan-info.github.io/daegu-donggu/special.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
   </url>
 </urlset>
